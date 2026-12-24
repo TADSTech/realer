@@ -1,0 +1,7 @@
+.env*
+!.env.example
+.vercel
+Proof checker build plan.md
+.claude/
+.agents/
+skills-lock.json

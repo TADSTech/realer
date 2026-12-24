@@ -1,0 +1,55 @@
+/* same paper, chalk and pen as index.html */
+@font-face{font-family:Garamond;font-weight:400;font-display:swap;src:url(fonts/EBGaramond-400.woff2) format("woff2")}
+@font-face{font-family:Garamond;font-weight:700;font-display:swap;src:url(fonts/EBGaramond-700.woff2) format("woff2")}
+@font-face{font-family:Scrawl;font-display:swap;src:url(fonts/NothingYouCouldDo-Regular.ttf) format("truetype")}
+:root{color-scheme:light dark;--bg:#f1ead8;--sheet:#fdfaf0;--soft:#f3eede;--ink:#17203c;--mute:#4b5068;--line:#d8ceb4;--rule:#d3deea;--edge:#7b745f;--accent:#243a73;--on:#fdfaf0;--rail:#1f3b37;--railink:#f4efe0;--railmute:#bccdc4;--railline:#4d6c65;--railhi:#2c4e48;--gilt:#c9ab6b;--bad:#ab1f16;--badbg:#fbe8e0;--good:#175c38;--goodbg:#e7f0e1;--warn:#714500;--warnbg:#f8ebc4;--note:#fbeda6;--grid:#24407a12;--margin:#c2302377;--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .15 0 0 0 .22 -.06'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");--serif:Garamond,"Iowan Old Style",Cambria,Georgia,serif;--hand:Scrawl,"Segoe Print","Bradley Hand",cursive}
+:root{--cloth:repeating-linear-gradient(0deg,#ffffff0a 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,#0000001f 0 1px,transparent 1px 3px)}
+@media (prefers-color-scheme:dark){:root{--bg:#101c18;--sheet:#16261f;--soft:#1d3028;--ink:#edf0e4;--mute:#b4c3b9;--line:#344a40;--rule:#2a4137;--edge:#7f988c;--accent:#f2df9a;--on:#16261f;--rail:#0a1310;--railink:#edf0e4;--railmute:#a6b8ad;--railline:#2d4038;--railhi:#1b2c25;--gilt:#a89464;--bad:#ff9f8a;--badbg:#35241f;--good:#99dcaf;--goodbg:#1c3627;--warn:#f0c675;--warnbg:#35301a;--note:#33401f;--grid:#e8f0e00a;--margin:#ff9f8a66;--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.65' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .93 0 0 0 0 .94 0 0 0 0 .89 0 0 0 .3 -.11'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:repeating-linear-gradient(transparent 0 calc(1.75rem - 1px),var(--grid) 0 1.75rem),repeating-linear-gradient(90deg,transparent 0 calc(1.75rem - 1px),var(--grid) 0 1.75rem),var(--grain),var(--bg);color:var(--ink);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-wrap:anywhere}
+a{color:var(--accent);text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+header{background:var(--cloth),var(--rail);color:var(--railink);border-bottom:6px double var(--gilt);padding:.75rem 1rem;display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;justify-content:space-between}
+header a{color:var(--railink)}
+header :focus-visible{outline-color:#f2df9a}
+.brand{display:flex;align-items:center;gap:.625rem;font:700 1.375rem/1.2 var(--serif);text-decoration:none}
+.brand span{display:grid;place-items:center;width:2.25rem;height:2.25rem;border-radius:50%;background:#f4efe0;color:#1f3b37;box-shadow:0 0 0 2px var(--rail),0 0 0 3px var(--gilt);font:1.375rem "Cambria Math",Cambria,serif;rotate:-6deg;transition:rotate .3s}
+.brand:hover span{rotate:354deg}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.25rem}
+nav a{display:flex;align-items:center;min-height:2.75rem;padding:0 .75rem;border-radius:10px;text-decoration:none;font-weight:600;font-size:.9375rem}
+nav a:hover{background:var(--railhi)}
+nav a[aria-current=page]{background:var(--railhi);box-shadow:inset 0 0 0 1px var(--railmute)}
+main{position:relative;width:calc(100% - 2rem);max-width:44rem;margin:1.75rem auto;padding:1.5rem clamp(1.125rem,5vw,2.5rem) 2rem clamp(2rem,7vw,3.75rem);background:linear-gradient(90deg,transparent clamp(1rem,4vw,2rem),var(--margin) 0 calc(clamp(1rem,4vw,2rem) + 2px),transparent 0),var(--sheet);border:1px solid var(--line);border-radius:6px 14px 14px 6px;box-shadow:0 1px 2px #1a12000f,0 14px 30px -20px #1a120066;animation:rise .5s ease-out backwards}
+@keyframes rise{from{opacity:0;translate:0 .75rem}}
+h1{margin:0 0 1.25rem;font:700 clamp(2rem,1.5rem + 2vw,2.75rem)/1.1 var(--serif);width:fit-content;padding-bottom:.375rem;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 10' preserveAspectRatio='none'%3E%3Cpath d='M1 7C22 3 55 2 99 4M12 9C40 7 66 7 88 8' fill='none' stroke='%23d8473a' stroke-width='2' vector-effect='non-scaling-stroke' stroke-linecap='round'/%3E%3C/svg%3E") bottom/100% .55rem no-repeat}
+h2{margin:1.75rem 0 .5rem;font:700 1.375rem/1.25 var(--serif)}
+p,ul,ol{margin:0 0 .75rem}
+main ul,main ol{padding-left:1.25rem}
+li{margin-bottom:.25rem}
+.date{color:var(--mute);font-size:.875rem}
+code{font-size:.9em;background:var(--soft);border-radius:4px;padding:.1em .3em}
+mark{background:var(--warnbg);color:var(--warn);border-radius:4px;padding:.1em .3em;font-weight:600}
+footer{margin-top:auto;padding-bottom:max(1.5rem,env(safe-area-inset-bottom))!important;padding:0 1rem 1.5rem;text-align:center;color:var(--mute);font-size:.875rem}
+/* faded working in the margins, only where there is room beside the sheet */
+@media (min-width:72rem){body::after{content:"∀ε > 0  ∃δ > 0\A |x − a| < δ\A ⇒ |f(x) − L| < ε   ∎";white-space:pre;position:fixed;right:2rem;bottom:3rem;font:1.375rem/1.8 var(--hand);color:var(--mute);opacity:.45;rotate:-7deg;pointer-events:none;max-width:12rem;font-size:1.125rem}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* scrollbars: a pencil stroke. Chromium drops the ::-webkit rules once scrollbar-color is set, so each engine gets one or the other. */
+@media (forced-colors:none){
+  @supports selector(::-webkit-scrollbar){
+    ::-webkit-scrollbar{width:12px;height:12px}
+    ::-webkit-scrollbar-track,::-webkit-scrollbar-corner{background:transparent}
+    ::-webkit-scrollbar-thumb{background:var(--edge) padding-box;border:3px solid transparent;border-radius:999px;min-height:2.5rem;min-width:2.5rem}
+    ::-webkit-scrollbar-thumb:hover,::-webkit-scrollbar-thumb:active{background-color:var(--accent);border-width:2px}
+    html::-webkit-scrollbar-track{background:var(--bg)}
+  }
+  @supports not selector(::-webkit-scrollbar){
+    *{scrollbar-width:thin;scrollbar-color:var(--edge) transparent}
+    html{scrollbar-color:var(--edge) var(--bg)}
+  }
+}
+@media (max-width:30rem){
+  header{gap:.25rem;padding:.5rem .75rem}
+  nav ul{gap:0}
+  nav a{padding:0 .625rem}
+  main{width:calc(100% - 1rem);margin-block:.75rem}
+}

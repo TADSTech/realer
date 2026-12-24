@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Proof checker</title>
+<meta name="description" content="What the proof checker sends, stores and logs.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="pages.css">
+</head>
+<body>
+<header>
+<a class="brand" href="./"><span aria-hidden="true">∀</span>Proof checker</a>
+<nav aria-label="Pages">
+<ul>
+<li><a href="./">Back to the checker</a></li>
+<li><a href="about.html">About me</a></li>
+<li><a href="privacy.html" aria-current="page">Privacy policy</a></li>
+<li><a href="ai-notice.html">AI notice</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<h1>Privacy policy</h1>
+<p class="date">Last updated <time datetime="2026-12-24">24 December 2026</time></p>
+<p>Do not put personal information in a claim or a proof. Your text goes to outside AI providers, and free tiers may log it or use it for training.</p>
+
+<h2>What is sent, and where</h2>
+<p>When you run a check, your browser sends the claim and the proof to this site's server function. The function passes them to an AI provider. With the site's own keys it tries these in order, skipping any that has no key set up:</p>
+<ol>
+<li><a href="https://policies.google.com/privacy">Google</a> (Gemini)</li>
+<li><a href="https://openrouter.ai/privacy">OpenRouter</a>, which routes the request to a company that hosts the model</li>
+<li><a href="https://www.anthropic.com/legal/privacy">Anthropic</a> (Claude)</li>
+</ol>
+<p>If one attempt fails, the function may try another model or provider, so more than one of them can receive the same text. Each provider handles it under its own terms.</p>
+
+<h2>Photos of notes</h2>
+<p>If you press "Upload notes", your browser shrinks the picture and sends that copy the same way as a proof: to this site's server and then to the providers above, so they can turn it into text. The smaller copy drops the camera and location details stored in the original file, but anything visible in the photo is still sent. Cover your name, student number and anything private first. The code of this site does not save the picture.</p>
+
+<h2>If you use your own API key</h2>
+<p>Your key is sent to this site's server with each check, and the server uses it to call the provider you chose. Your text then goes only to that provider (for OpenRouter, that includes the model host). The code of this site does not store or log your key.</p>
+
+<h2>What your browser keeps</h2>
+<p>The checker saves these in your browser's own storage:</p>
+<ul>
+<li>Your last 20 checks, with their claims, proofs and results, until you close the tab.</li>
+<li>The draft you are typing, until you close the tab.</li>
+<li>Your choice of editor view (write, preview or both), until you close the tab.</li>
+<li>If you enter your own key: the key, the provider and the model name, until you close the tab. In this tab storage the key is not encrypted.</li>
+<li>If you tick "Remember on this device": an encrypted copy of the key, with the provider and model name, in local storage until you remove it.</li>
+</ul>
+
+<h2>How a remembered key is protected</h2>
+<p>You choose a passphrase of at least 8 characters. Your browser turns it into an encryption key (PBKDF2 with SHA-256, 600,000 rounds, a random salt) and encrypts the API key with AES-GCM. Only the encrypted result is saved on the device. The passphrase is not saved or sent anywhere, so if you forget it, press "Forget key" and enter the API key again. You unlock the key once in each new tab, and it then stays in that tab's storage until you close it.</p>
+<p>This protects the saved copy against someone who reads your browser's storage later. It does not protect against a malicious browser extension, or against harmful script running in the page, while the key is unlocked. Someone who has the saved copy can also guess at a weak passphrase, so pick a long one.</p>
+
+<h2>How to delete it</h2>
+<p>Closing the tab ends the session storage, although a browser that restores closed tabs may bring it back. To remove a saved key, open "API key" on the checker and press "Forget key". To remove everything, clear this site's data in your browser settings.</p>
+
+<h2>Accounts, analytics and cookies</h2>
+<p>This site has no accounts and no database. Its code sets no cookies and runs no analytics.</p>
+
+<h2>Server logs</h2>
+<p>The site is hosted on <a href="https://vercel.com/legal/privacy-policy">Vercel</a>, which keeps its own logs of requests.</p>
+<p>The site's code also writes a log entry when a check fails. It records the provider, the model if one had been chosen (including a model name you typed) and the type of error. For checks made with the site's keys, it can also include up to 500 characters of the provider's error reply, which could quote part of what you sent. When you use your own key, that reply is left out. An unexpected fault in the server logs the error's name and message.</p>
+</main>
+<footer>
+<p>Proof checker for undergraduate real analysis. Built for ConstructEd 2026.</p>
+</footer>
+</body>
+</html>
