@@ -107,6 +107,8 @@ if (args.selftest) {
     console.log(`Step correct (extra):          ${r.step.join("/")}`);
     for (const m of r.missed)
       console.log(`  missed ${m.id}: expected ${m.verdict}, got ${m.out.verdict}${m.out.step ? ` at step ${m.out.step}` : ""}`);
+    for (const x of results.filter((x) => x.split === split && x.verdict === "flawed" && x.out?.verdict === "flawed" && x.out.mistake !== x.mistake))
+      console.log(`  type ${x.id}: expected ${x.mistake}, got ${x.out.mistake}`);
     console.log(`Errors: ${r.errors.length}`);
     for (const e of r.errors) console.log(`  error ${e.id}: ${e.error}`);
   }

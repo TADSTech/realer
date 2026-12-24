@@ -26,7 +26,7 @@ const button = (text, cls, onclick) => {
 /* ---- own key ---- */
 const provider = $("provider"), key = $("key"), model = $("model"), remember = $("remember"), panel = $("panel");
 const names = { gemini: "Gemini", openrouter: "OpenRouter", claude: "Claude" };
-const hints = { gemini: "gemini-helium", openrouter: "automatic free model", claude: "claude-opus-5-6" };
+const hints = { gemini: "gemini-3.5-flash-lite", openrouter: "automatic free model", claude: "claude-opus-5-6" };
 const STORE = "byok";
 
 // own: the unlocked key, held in memory and in this tab's storage. localStorage only ever gets it encrypted.

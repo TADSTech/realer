@@ -29,7 +29,7 @@ With the site's own keys, the checker tries Gemini first, then OpenRouter, then 
 | `GEMINI_API_KEY` | At least one of the three keys | Enables Gemini |
 | `OPENROUTER_API_KEY` | At least one of the three keys | Enables OpenRouter |
 | `ANTHROPIC_API_KEY` | At least one of the three keys | Enables Claude |
-| `GEMINI_MODEL` | No | Gemini model. Default `gemini-helium` |
+| `GEMINI_MODEL` | No | First Gemini model. Default `gemini-3.5-flash-lite`; `gemini-helium` is tried next |
 | `OPENROUTER_MODELS` | No | Comma-separated model IDs that replace the automatic pick |
 | `CLAUDE_MODEL` | No | Claude model. Default `claude-opus-5-6` |
 

@@ -27,7 +27,7 @@
 <h2>Which models may answer</h2>
 <p>With the site's keys, the checker tries these in order, depending on which keys are set up:</p>
 <ol>
-<li>Google Gemini, by default <code>gemini-helium</code>.</li>
+<li>Google Gemini: <code>gemini-3.5-flash-lite</code> by default, then <code>gemini-helium</code> if that fails.</li>
 <li>Free models on OpenRouter. The checker picks up to three from OpenRouter's current list, so they change over time.</li>
 <li>Anthropic Claude, by default <code>claude-opus-5-6</code>. Anthropic may hand a refused request to another Claude model.</li>
 </ol>
@@ -43,7 +43,7 @@
 <p>Every model gets the same checking advice, such as verifying a theorem's hypotheses and testing a doubtful step against hard cases. It was distilled by hand from three agent skills: math-olympiad, proof-writer and math-reasoning. The skills themselves do not run.</p>
 
 <h2>Accuracy</h2>
-<p>There are no accuracy figures yet. The checker has not been tested with live models, so we do not know how often it is right.</p>
+<p>On 25 December 2026 we ran 28 short test proofs, 20 with a planted mistake and 8 correct. Claude Sonnet 5.6 caught all 20 and accused none of the 8. The free models were less reliable and often had no capacity to answer. The set is small and was written with AI help, so read these as a rough guide. The <a href="https://github.com/TADSTech/realer/blob/main/WRITEUP.md">write-up</a> has the full numbers.</p>
 
 <h2>How the site was built</h2>
 <p>AI coding assistants (Claude Code) were used to build this project.</p>
