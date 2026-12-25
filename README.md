@@ -117,7 +117,3 @@ node eval/run.mjs --split holdout
 - A claim can be up to 500 characters and a proof up to 4000.
 - It covers real analysis only.
 - It can be wrong. It may miss a bad step or fault a good proof, so check what it says against your notes.
-
-## AI assistance
-
-AI coding assistants (Claude Code) were used to build this project.

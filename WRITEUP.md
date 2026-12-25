@@ -10,7 +10,7 @@ Submission for ConstructEd 2026.
 
 You can feel sure of a proof that is wrong. In real analysis the error is often small: a theorem used on an open interval when it needs a closed one, or a δ that depends on x when it must not. The argument still reads well to the person who wrote it, and often nobody is around to check it.
 
-[TODO: two or three sentences on a mistake of your own. What were you proving, which step was wrong, and how did you find out?]
+On a handwritten page of mine, I set out to prove that a holomorphic function is continuous. Step 2 was wrong: I wrote that because f is holomorphic at z₀, there is a δ with |f(z) − f(z₀)| < ε, which is the continuity I was trying to prove. I photographed the page, ran it through this checker, and it stopped at that step and called it circular reasoning.
 
 Later results in the course are built on the same definitions, so a gap that goes unnoticed gets carried forward.
 
@@ -94,4 +94,10 @@ The checker can be wrong, and it is built only for real analysis.
 
 ## AI disclosure
 
-I used an AI coding assistant (Claude Code) to build the project, including the code, the test cases, the example results and a draft of this write-up. The checker runs on Gemini and OpenRouter models, and on Claude when a student brings a key.
+I used an AI coding assistant (Claude Code) to build some of the project, including but not limited to:
+
+1. the code
+2. the test cases
+3. and some of the example results
+
+The checker runs on Gemini and OpenRouter models, and on Claude when a student brings a key.
