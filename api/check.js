@@ -167,6 +167,8 @@ async function ask({ system, user, schema, parse, image }, { provider, apiKey, m
   // A broken server key or model is the site's problem, not the visitor's.
   if (!byok && (last.kind === "key" || last.kind === "model"))
     [status, message] = [503, "Live checking is off right now. The examples still work."];
+  else if (!byok && (last.kind === "busy" || last.kind === "down"))
+    message = "This is a free service, and my shared keys may be throttled right now. Adding your own API key can help (see API key in the menu), or try again in a minute. Priority AI access is coming soon.";
   throw fail(status, message);
 }
 

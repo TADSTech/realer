@@ -88,6 +88,7 @@ The set is small, and the mistakes are textbook ones. An AI assistant wrote the 
 - Collect real proofs from coursemates, with their permission, and have someone who teaches analysis mark them.
 - Tighten the definitions of "unjustified step", "missing hypothesis" and "false claim" in the prompt, then score again on new held-out cases.
 - Test on real phones and with untidier handwriting.
+- Earn money from priority AI access, shown as "coming soon" in the app. Checking with the shared keys is free today.
 
 The checker can be wrong, and it is built only for real analysis.
 
